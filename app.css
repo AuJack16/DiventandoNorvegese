@@ -101,3 +101,6 @@ summary{cursor:pointer;font-weight:800;color:var(--deep);padding:10px 0}
 @media(max-width:560px){nav a{font-size:15px;padding-inline:0}.foot .go{width:100%}.foot button:not(.go){flex:1}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 .lvs{margin-top:14px}
+.per{padding:0;width:38px;height:38px;border-radius:50%;display:inline-grid;place-items:center;flex:none;margin-left:auto;background:var(--mist);color:var(--deep)}.per svg{width:20px;height:20px}.mid .per{margin-left:0}
+.alf{display:grid;grid-template-columns:repeat(auto-fill,minmax(74px,1fr));gap:10px;margin-top:14px}.alf button{font-size:22px;font-weight:800;padding:12px 4px}
+.who{font-size:15px;margin-top:10px}
